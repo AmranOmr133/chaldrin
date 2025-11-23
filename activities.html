@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إسعافك ينقذ حياتي - أنشطة</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <i class="fas fa-heartbeat fa-2x" style="color: var(--danger-color);"></i>
+                    <span>إسعافك ينقذ حياتي</span>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="about.html">من نحن</a></li>
+                    <li><a href="objectives.html">الأهداف</a></li>
+                    <li><a href="learn.html">تعلم الإسعافات</a></li>
+                    <li><a href="activities.html" class="active">أنشطة</a></li>
+                    <li><a href="assessment.html">اختبر نفسك</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container" style="margin-top: 3rem;">
+        <h1 style="text-align: center; margin-bottom: 2rem;">أنشطة تفاعلية 🧩</h1>
+
+        <div class="activity-container"
+            style="background: var(--white); padding: 2rem; border-radius: var(--border-radius); box-shadow: var(--shadow);">
+            <h2 style="color: var(--secondary-color); margin-bottom: 1.5rem;">ماذا تفعل لو...؟</h2>
+
+            <div class="scenario" style="margin-bottom: 2rem; border-bottom: 2px dashed #eee; padding-bottom: 1rem;">
+                <h3 style="margin-bottom: 1rem;">صديقك وقع وانجرحت ركبته في الملعب 🏃‍♂️</h3>
+                <div class="options">
+                    <button class="btn" onclick="checkScenario(this, true)"
+                        style="margin: 5px; background-color: #95a5a6;">أغسل الجرح بالماء وأضع عليه ضمادة</button>
+                    <button class="btn" onclick="checkScenario(this, false)"
+                        style="margin: 5px; background-color: #95a5a6;">أضع عليه تراباً ليوقف النزيف</button>
+                </div>
+                <p class="feedback" style="margin-top: 10px; font-weight: bold;"></p>
+            </div>
+
+            <div class="scenario" style="margin-bottom: 2rem; border-bottom: 2px dashed #eee; padding-bottom: 1rem;">
+                <h3 style="margin-bottom: 1rem;">أختك الصغيرة لمست المكواة الساخنة 🔥</h3>
+                <div class="options">
+                    <button class="btn" onclick="checkScenario(this, false)"
+                        style="margin: 5px; background-color: #95a5a6;">أضع عليها معجون أسنان</button>
+                    <button class="btn" onclick="checkScenario(this, true)"
+                        style="margin: 5px; background-color: #95a5a6;">أضع يدها تحت ماء الصنبور البارد</button>
+                </div>
+                <p class="feedback" style="margin-top: 10px; font-weight: bold;"></p>
+            </div>
+
+        </div>
+    </main>
+
+    <script>
+        function checkScenario(btn, isCorrect) {
+            const feedback = btn.parentElement.nextElementSibling;
+            if (isCorrect) {
+                feedback.textContent = "أحسنت! تصرف صحيح ✅";
+                feedback.style.color = "var(--accent-color)";
+                btn.style.backgroundColor = "var(--accent-color)";
+            } else {
+                feedback.textContent = "حاول مرة أخرى! هذا تصرف خاطئ ❌";
+                feedback.style.color = "var(--danger-color)";
+                btn.style.backgroundColor = "var(--danger-color)";
+            }
+        }
+    </script>
+</body>
+
+</html>

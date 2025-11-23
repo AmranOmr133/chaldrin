@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إسعافك ينقذ حياتي - اختبر نفسك</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <i class="fas fa-heartbeat fa-2x" style="color: var(--danger-color);"></i>
+                    <span>إسعافك ينقذ حياتي</span>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="about.html">من نحن</a></li>
+                    <li><a href="objectives.html">الأهداف</a></li>
+                    <li><a href="learn.html">تعلم الإسعافات</a></li>
+                    <li><a href="activities.html">أنشطة</a></li>
+                    <li><a href="assessment.html" class="active">اختبر نفسك</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container" style="margin-top: 3rem;">
+        <h1 style="text-align: center; margin-bottom: 2rem;">اختبر معلوماتك يا بطل! 🏆</h1>
+
+        <div class="quiz-container"
+            style="background: var(--white); padding: 2rem; border-radius: var(--border-radius); box-shadow: var(--shadow); max-width: 800px; margin: 0 auto;">
+            <div id="quiz">
+                <div class="question-section">
+                    <h2 id="question" style="color: var(--primary-color); margin-bottom: 1.5rem;">السؤال يظهر هنا</h2>
+                </div>
+                <div class="answer-section" style="display: flex; flex-direction: column; gap: 10px;">
+                    <button class="btn" onclick="checkAnswer(0)">الخيار 1</button>
+                    <button class="btn" onclick="checkAnswer(1)">الخيار 2</button>
+                    <button class="btn" onclick="checkAnswer(2)">الخيار 3</button>
+                </div>
+                <p id="score" style="margin-top: 20px; font-weight: bold; text-align: center; display: none;"></p>
+                <button id="next-btn" class="btn"
+                    style="margin-top: 20px; background-color: var(--accent-color); display: none;"
+                    onclick="nextQuestion()">السؤال التالي</button>
+            </div>
+        </div>
+    </main>
+
+    <script src="assets/js/script.js"></script>
+</body>
+
+</html>
